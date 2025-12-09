@@ -6,8 +6,8 @@
   "main": "index.js",
   "scripts": {
     "clean": "rimraf dist",
-    "start": "webpack serve --mode development --open --hot",
-    "build": "webpack --mode production",
+    "start": "node init && webpack serve --mode development --open --hot",
+    "build": "node init && webpack --mode production",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
